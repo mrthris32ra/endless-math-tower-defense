@@ -1,4 +1,4 @@
-# endless-math-tower-defense
+# Endless Math Tower Defense
 A Math-based tower defense (TD) game project that I'm working on. Will be fully released in 2027!
 
 Description: Endless Math Tower Defense is a Mathematics-themed Tower Defense game created by Mr. Thristan Ezra based on his knowledge perception to mathematics. Planned to be released in 2027, this game was still in development until the beta test ends.
