@@ -1,7 +1,7 @@
 # Endless Math Tower Defense
 A Math-based tower defense (TD) game project that I'm working on. Will be fully released in 2027!
 
-Description: Endless Math Tower Defense is a Mathematics-themed Tower Defense game created by Mr. Thristan Ezra based on his knowledge perception to mathematics. By using Grok as a Game Engine, with creating the template while reading and analyzing the AI-generated code before modifying and editing. Planned to be released in 2027, this game was still in development until the beta test ends.
+Description: Endless Math Tower Defense is a Mathematics-themed Tower Defense game created by Mr. Thristan Ezra based on his knowledge perception to mathematics. By using Grok as Game Engine, with creating the template while reading and analyzing the AI-generated code before modifying and editing. Planned to be released in 2027, this game was still in development until the beta test ends.
 
 Plot: The player must place prime numbers (towers) to defend against enemy math & physics symbols from the defense field, with battling huge bosses to gain higher rewards. 
 
